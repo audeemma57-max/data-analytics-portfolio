@@ -58,7 +58,7 @@ A newsvendor-based ordering strategy built on the club's existing forecasts:
 🔗 [View project](https://github.com/audeemma57-max/le-club-francais-du-vin-analyse)
 
 ## Financial Statement Analysis: L’Oréal (2023–2025)
-*Individual Excel project, SKEMA Business School
+*Individual Excel project, SKEMA Business School*
 
 A three-year diagnosis of L’Oréal’s financial health, built from consolidated statements:
 
@@ -66,6 +66,10 @@ A three-year diagnosis of L’Oréal’s financial health, built from consolidat
 - Found that EBIT margin rose slightly (19.8 % → 20.2 %) while net margin fell (15.0 % → 13.9 %), and traced the gap to reported vs. recurring net profit (−4.4 % vs. +0.3 % in 2025)
 - Showed that net debt dropped from €3.9bn to €1.6bn in 2025 even though gross debt increased, because cash more than doubled; free cash flow (€7.2bn) covered dividends (€3.9bn) almost twice
 - Documented limits: year-end ratios, supplier days estimated from cost of sales, data converted from USD (Orbis), single company with no peer comparison
+
+ 🔗 [View project](https://github.com/audeemma57-max/analyse-financiere-loreal)
+ 
+  
   
 
 ##  Areas of Interest
