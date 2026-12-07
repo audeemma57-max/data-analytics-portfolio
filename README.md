@@ -70,6 +70,27 @@ A three-year diagnosis of L’Oréal’s financial health, built from consolidat
  🔗 [View project](https://github.com/audeemma57-max/analyse-financiere-loreal)
  
   
+### Operational Risk Incident Analysis (SQL)
+
+**SQL | SQLite | Data Quality | Risk Analytics | Python**
+
+Analysis of a synthetic operational-risk incident register for a fictional bank: 1,501 incidents, 333 action plans, 6 business lines and 8 risk categories (Basel event types + cyber). All data is synthetic.
+
+The project includes:
+
+- Relational database design (4 tables, primary and foreign keys, indexes)
+- Python scripts to generate the data and load it into SQLite
+- 14 SQL queries: joins, GROUP BY / HAVING, CTEs and window functions (SUM OVER, RANK, LAG)
+- Loss analysis by business line and risk category (frequency vs severity)
+- Monitoring of overdue action plans on high and critical incidents
+- Analysis of how incidents are detected (control effectiveness)
+- Data quality checks (negative values, missing fields, duplicates)
+- Flat tables ready for Power BI
+
+Key findings: Retail Banking and Corporate & Investment Banking account for about 51% of net loss; "Clients, Products & Business Practices" is only 9% of incidents but the largest loss category; high and critical incidents take about twice as long to close.
+
+[See the project](/)
+
   
 
 ##  Areas of Interest
