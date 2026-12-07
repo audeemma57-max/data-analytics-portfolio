@@ -89,7 +89,7 @@ The project includes:
 
 Key findings: Retail Banking and Corporate & Investment Banking account for about 51% of net loss; "Clients, Products & Business Practices" is only 9% of incidents but the largest loss category; high and critical incidents take about twice as long to close.
 
-[See the project](https://github.com/audeemma57-max/SQL-OPERATINAL-RISK/)
+🔗 [View project](https://github.com/audeemma57-max/SQL-OPERATINAL-RISK/)
 
   
 
